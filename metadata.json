@@ -1,0 +1,8 @@
+{
+  "name": "Maryam",
+  "description": "Fast, simple, and secure private messaging with end-to-end encryption, voice & video calling, media sharing, and Gemini AI assistant with Google Maps Grounding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
+
